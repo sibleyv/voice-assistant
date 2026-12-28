@@ -201,4 +201,4 @@ The board clearances and port positions came from an existing Jetson case that I
 - [Qwen 2.5](https://github.com/QwenLM/Qwen2.5) via [Ollama](https://ollama.com), [OpenAI Whisper](https://github.com/openai/whisper), [Piper](https://github.com/rhasspy/piper) and its voices, [Open-Meteo](https://open-meteo.com), [Tavily](https://tavily.com) and [ddgs](https://github.com/deedy5/ddgs). Each is used under its own licence. Models and voices are downloaded separately and are not part of this repository.
 - `voice_assistant/lkwake/` and the wake word model are built on [livekit-wakeword](https://github.com/livekit/livekit-wakeword) (Apache-2.0; see `lkwake/LICENSE` and `lkwake/NOTICE`).
 
-<!-- LICENSE: choose a licence for this project's own code and add a LICENSE file at the repo root. -->
+This project's own code and the robot head design are released under the [MIT License](LICENSE). `voice_assistant/lkwake/` stays under Apache-2.0.
