@@ -195,6 +195,7 @@ The board clearances and port positions came from an existing Jetson case that I
 - Whisper sometimes mishears uncommon names. Add them to `WHISPER_HINT`.
 - "Hey Jinx" can be missed while she is speaking loudly, because her own voice masks it. Proper echo cancellation would fix that.
 - Timers are kept in memory and are lost on restart.
+- There is a noticeable pause between a request and her reply. Everything runs in sequence on the Jetson: she waits for you to stop talking, then Whisper transcribes, Qwen writes the reply and Piper speaks it. Web searches take longer because of the extra lookup. To shorten the wait, she speaks each sentence as soon as it's ready, and simple requests like timers and the clock skip the language model.
 
 ## Credits and licences
 
