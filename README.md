@@ -6,7 +6,7 @@ She sits in a 3D-printed robot head and starts by herself when plugged in: no ke
 
 ![Jinx: a white faceted robot head with one blue eye on a black vented base, between two desk speakers](robot_portfolio/1_hero.jpg)
 
-<!-- DEMO VIDEO: drag the .mp4 here in GitHub's web editor -->
+https://github.com/user-attachments/assets/8dd983ad-900f-4793-afe3-e88f36c8c86f
 
 ## What she can do
 
