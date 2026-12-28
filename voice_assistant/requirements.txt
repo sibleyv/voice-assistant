@@ -1,0 +1,12 @@
+# Versions running on the Jetson (Python 3.10, JetPack 6.2.1).
+# torch must be NVIDIA's Jetson build with CUDA, not the PyPI wheel.
+torch==2.9.1
+openai-whisper==20250625
+piper-tts==1.8.0
+onnxruntime==1.23.2
+numpy==2.2.6
+sounddevice==0.5.5
+requests==2.33.0
+tavily-python==0.8.5
+ddgs==9.16.1
+python-dotenv==1.2.4

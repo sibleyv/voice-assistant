@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Robot head assembly</title>
+<meta name="claude:search" content="Illustrated step-by-step assembly guide for a snap-together 3D-printed robot head that houses a Jetson Orin Nano. Ten steps with labeled pictures, a parts count, how to open it again and fixes for tight or loose snaps. White page with black and red bands; like a flat-pack instruction sheet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#15181d;--red:#b81616;--pale:#f1f2f4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+img{display:block;width:100%;height:auto;background:#fff}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0 0 16px}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 18px}
+h3{font-size:24px;line-height:1.15;margin:0 0 10px}
+p,ul,ol{margin:0 0 12px;max-width:66ch}ul,ol{padding-left:1.2em}li{margin-bottom:6px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;background:var(--ink);color:#fff}
+.hero div{padding:clamp(28px,5vw,72px) max(5vw,16px);align-self:center}
+.hero img{height:100%;max-height:640px;object-fit:contain}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}
+table{border-collapse:collapse;width:100%}td{padding:8px 0;border-bottom:1px solid #cfd3d9}td:last-child{text-align:right;font-weight:700}
+.step{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(16px,3vw,44px);align-items:center;padding-block:26px;border-top:2px solid var(--ink)}
+.step b.n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-size:22px;margin-bottom:10px}
+.tip{background:var(--pale);padding:12px 14px}
+.red{background:var(--red);color:#fff}
+@media(max-width:700px){.hero,.two,.step{grid-template-columns:1fr}.hero img{max-height:380px}}
+@media print{.step,.red{break-inside:avoid}td{padding:4px 0}td:last-child{white-space:nowrap}}
+</style></head><body>
+<header class="hero"><div><h1>Robot head assembly</h1>
+<p>Everything snaps together by hand. No glue, screws or tools.</p>
+<p>Build the head first (steps 1 to 5), then the base (6 to 8), then join them.</p></div>
+<img src="done.png" alt="Finished robot head: white faceted shell, black base, blue optic, red side plate"></header>
+
+<section class="band"><div class="in two"><div><h2>Parts to lay out</h2>
+<table><tbody>
+<tr><td>Head front, head back (white)</td><td>1 each</td></tr>
+<tr><td>Visor (black)</td><td>1</td></tr>
+<tr><td>Optic ring (white)</td><td>1</td></tr>
+<tr><td>Optic (blue)</td><td>1</td></tr>
+<tr><td>Spring bar, file optic_retainer (black)</td><td>1</td></tr>
+<tr><td>Side plate, ear bar (red)</td><td>1 each</td></tr>
+<tr><td>Neck, base, board stop (black)</td><td>1 each</td></tr>
+<tr><td>Double-ended pins (black)</td><td>8</td></tr>
+<tr><td>Rivets, T-shaped with a thin head (black)</td><td>4</td></tr>
+<tr><td>Feet, T-shaped with a thick block (black)</td><td>4</td></tr>
+</tbody></table></div>
+<img src="exploded.png" alt="Exploded view of every part"></div></section>
+
+<section class="band red"><div class="in"><h2>Before you start</h2><ul>
+<li>Clear any strings or blobs from the square sockets, and from the slits in the pins, rivets and feet.</li>
+<li>Dry-fit each joint by hand. Press straight and firmly until the parts meet with no gap.</li>
+<li>Work on a folded towel. The optic sticks out past the face and will scratch on a hard table.</li>
+<li>Unplug the Jetson and touch bare metal before you handle it.</li></ul></div></section>
+
+<main class="band"><div class="in">
+<article class="step"><img src="step1.png" alt="Visor, ring and optic lined up behind the front half"><div><b class="n">1</b><h3>Load the visor, ring and optic</h3>
+<ol><li>Lay the front half face down on the towel with its open side up.</li><li>Drop the visor into the face opening. Its wide lip stays inside.</li><li>Drop the ring into the round hole, lip toward you.</li><li>Drop the optic into the ring, stepped side toward the face.</li></ol>
+<p class="tip">The visor only fits one way. Its big round hole goes on the same side as in the picture.</p></div></article>
+
+<article class="step"><img src="step2.png" alt="Spring bar moving toward the back of the optic"><div><b class="n">2</b><h3>Click in the spring bar</h3>
+<ol><li>Hold the bar level with its two end fingers pointing at you.</li><li>Put the thicker end over the plain part of the visor and the thinner end over the optic.</li><li>Push both ends down until the fingers catch in the two side blocks.</li></ol>
+<p class="tip">The optic, ring and visor should now stay put when you lift the front half. To undo it, pinch both fingers inward.</p></div></article>
+
+<article class="step"><img src="step3.png" alt="Side plate, ear bar and four pins going into the front half"><div><b class="n">3</b><h3>Add the side plate, ear bar and 4 pins</h3>
+<ol><li>Slide the side plate into the large side opening, smooth face outward.</li><li>Slide the ear bar into the narrow opening on the other side.</li><li>Press 4 pins into the 4 round posts, until only half of each pin shows.</li></ol>
+<p class="tip">The plate and bar will be loose for now. The back half locks them in.</p></div></article>
+
+<article class="step"><img src="step4.png" alt="Back half closing onto the front half"><div><b class="n">4</b><h3>Close the head</h3>
+<ol><li>Line the back half up with the pins, the side plate and the ear bar.</li><li>Press evenly, working around the corners, until the seam closes.</li></ol>
+<p class="tip">If a gap stays open, check that the side plate and ear bar sit in both openings. Don't force it.</p></div></article>
+
+<article class="step"><img src="step5.png" alt="Neck with four pins below the head"><div><b class="n">5</b><h3>Press on the neck</h3>
+<ol><li>Press the other 4 pins into the top of the neck, halfway.</li><li>Turn the head upside down on the towel.</li><li>Point the neck plate's two cut corners toward the face and press the neck on.</li></ol>
+<p class="tip">The pins won't line up if the neck is backwards.</p></div></article>
+
+<article class="step"><img src="step6.png" alt="Four feet going into the underside of the base"><div><b class="n">6</b><h3>Snap in the feet</h3>
+<ol><li>Turn the empty base upside down.</li><li>Press a foot into each corner socket, with its long side running front to back.</li></ol></div></article>
+
+<article class="step"><img src="step7.png" alt="Jetson lowering into the base, then sliding back"><div><b class="n">7</b><h3>Put the Jetson in</h3>
+<ol><li>Hold the Jetson with its fan up and its ports toward the port wall.</li><li>Lower it in close to the front wall, so it clears the two small tabs at the back.</li><li>Slide it back until the ports fill their openings.</li></ol>
+<p class="tip">The tabs hook over the board's rear edge. If it won't slide, lift it out and start again closer to the front.</p></div></article>
+
+<article class="step"><img src="step8.png" alt="Board stop dropping in front of the Jetson"><div><b class="n">8</b><h3>Lock it with the board stop</h3>
+<ol><li>Hold the stop in the gap in front of the board, prongs down.</li><li>Press it down until both pairs of prongs click through the floor.</li></ol>
+<p class="tip">Plug in a cable and pull it out again. The Jetson should stay where it is.</p></div></article>
+
+<article class="step"><img src="step9.png" alt="Head and neck above the base, with rivets"><div><b class="n">9</b><h3>Join the head to the base</h3>
+<ol><li>Check that nothing is lying on the fan.</li><li>Set the neck plate on the base, cut corners to the front.</li><li>Push a rivet through each corner of the plate until its head sits flush.</li></ol></div></article>
+
+<article class="step"><img src="step10.png" alt="Rear view with each port labeled"><div><b class="n">10</b><h3>Plug in and tie down the cables</h3>
+<ol><li>Connect power, the USB microphone and the USB speaker.</li><li>Loop zip ties through the slots in the rear shelf, so a tug pulls on the shelf and not the ports.</li></ol>
+<p class="tip">On the first long run in Super mode, check the base now and then. PLA starts to soften at around 55 to 60 °C. If any plastic feels soft, shut the Jetson down.</p></div></article>
+</div></main>
+
+<section class="band" style="background:var(--pale)"><div class="in two"><img src="service.png" alt="Neck lifting off the base"><div><h2>Opening it again</h2>
+<ol><li>Shut down the Jetson and unplug everything.</li><li>Hold the base down and pull straight up on the neck plate, not the head.</li><li>The rivets come up with the plate. To close it, set the plate back on and push them in.</li><li>To free the Jetson, squeeze the stop's prongs from under the base and lift the stop out.</li></ol>
+<h2 style="margin-top:28px">If a snap feels wrong</h2>
+<ul><li><strong>Too tight:</strong> look for strings in the socket first, then lightly sand the barbs.</li><li><strong>Too loose, or a pin breaks:</strong> swap in a spare, printed lying flat.</li></ul></div></div></section>
+</body></html>

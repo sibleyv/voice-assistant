@@ -1,0 +1,33 @@
+# Runs Jinx at boot and restarts her if she crashes.
+# Install:  sudo cp ~/voice-assistant/jinx.service /etc/systemd/system/
+#           sudo systemctl daemon-reload && sudo systemctl enable --now jinx
+# Logs:     journalctl -u jinx -f
+# Stop/start (e.g. to run assistant.py by hand for testing):
+#           sudo systemctl stop jinx   /   sudo systemctl start jinx
+
+[Unit]
+Description=Jinx voice assistant
+# Ollama (Qwen) must be running first; network is for web search and weather.
+Wants=ollama.service network-online.target
+After=ollama.service network-online.target sound.target
+# Give up if she crashes 5 times within 5 minutes (stops an endless restart loop).
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+User=vince
+Group=vince
+SupplementaryGroups=audio video render
+WorkingDirectory=/home/vince/voice-assistant
+# Print lines to the log straight away instead of in batches.
+Environment=PYTHONUNBUFFERED=1
+# Wait (up to 60 s) until Ollama actually answers, not just until its service started.
+ExecStartPre=/bin/sh -c 'for i in $(seq 60); do curl -s -o /dev/null http://127.0.0.1:11434 && exit 0; sleep 1; done; exit 1'
+ExecStart=/usr/bin/python3 /home/vince/voice-assistant/assistant.py
+Restart=on-failure
+RestartSec=5
+# Loading Qwen + Whisper can take a while on a cold boot.
+TimeoutStartSec=120
+
+[Install]
+WantedBy=multi-user.target

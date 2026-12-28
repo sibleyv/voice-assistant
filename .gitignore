@@ -1,0 +1,21 @@
+# Jetson backup: holds personal data, must never be committed
+JetsonBackup/
+
+# Demo video: hosted by GitHub through the README instead
+robot_portfolio/*.mp4
+
+# Third-party case used only to take clearances from
+robot_head/reference/
+
+# build.py also exports STL copies; the repo keeps only the 3MF files
+robot_head/output/stl/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and personal data (also ignored in voice_assistant/)
+.env
+memory.json*
+notes.json*

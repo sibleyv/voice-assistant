@@ -1,0 +1,6 @@
+.env
+memory.json*
+notes.json*
+__pycache__/
+voices/
+backups/
